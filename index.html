@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KAFA Sekolah Kebangsaan Pelindung</title>
+  <meta name="description" content="Laman web rasmi KAFA Sekolah Kebangsaan Pelindung - Kelas Al-Quran dan Fardu Ain" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fas fa-calendar-alt"></i> <span id="current-date"></span></span>
+        <span><i class="fas fa-clock"></i> <span id="current-time"></span></span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+60987654321"><i class="fas fa-phone"></i> +609-876 5432</a>
+        <a href="mailto:kafa.skpelindung@moe.gov.my"><i class="fas fa-envelope"></i> kafa.skpelindung@moe.gov.my</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-logo">
+        <div class="logo-icon">
+          <div class="logo-crescent">☪</div>
+        </div>
+        <div class="header-title">
+          <h1>KAFA SK Pelindung</h1>
+          <p>Kelas Al-Quran dan Fardu Ain</p>
+          <p class="header-sub">Sekolah Kebangsaan Pelindung</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="jata-placeholder" title="Jata Negara Malaysia">
+          <img src="images/jata-negara.svg" alt="Jata Negara" class="jata-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <div class="jata-fallback">
+            <i class="fas fa-star" style="color:#cc0001; font-size:2rem;"></i>
+            <div style="font-size:0.6rem; font-weight:700; color:#003580; text-align:center; margin-top:4px;">MALAYSIA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Laman Utama</a></li>
+        <li class="dropdown">
+          <a href="pages/profil.html"><i class="fas fa-school"></i> Profil Sekolah <i class="fas fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="pages/profil.html#sejarah">Sejarah &amp; Latar Belakang</a></li>
+            <li><a href="pages/profil.html#visi-misi">Visi &amp; Misi</a></li>
+            <li><a href="pages/profil.html#pengurusan">Carta Pengurusan</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="pages/kurikulum.html"><i class="fas fa-book-open"></i> Kurikulum <i class="fas fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="pages/kurikulum.html#mata-pelajaran">Mata Pelajaran</a></li>
+            <li><a href="pages/kurikulum.html#jadual">Jadual Waktu</a></li>
+            <li><a href="pages/kurikulum.html#peperiksaan">Peperiksaan</a></li>
+          </ul>
+        </li>
+        <li><a href="pages/berita.html"><i class="fas fa-newspaper"></i> Berita &amp; Aktiviti</a></li>
+        <li><a href="pages/galeri.html"><i class="fas fa-images"></i> Galeri</a></li>
+        <li><a href="pages/hubungi.html"><i class="fas fa-envelope"></i> Hubungi Kami</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Laman Web Rasmi</div>
+      <h2 class="hero-title">KAFA Sekolah Kebangsaan Pelindung</h2>
+      <p class="hero-subtitle">Kelas Al-Quran dan Fardu Ain (KAFA)</p>
+      <p class="hero-verse">
+        <span class="arabic">اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ</span>
+        <span class="verse-trans">"Bacalah dengan nama Tuhanmu yang menciptakan"</span>
+        <span class="verse-ref">— Al-'Alaq: 1</span>
+      </p>
+      <div class="hero-buttons">
+        <a href="pages/profil.html" class="btn btn-primary">Ketahui Lebih Lanjut</a>
+        <a href="pages/hubungi.html" class="btn btn-outline">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announce-inner">
+      <span class="announce-label"><i class="fas fa-bullhorn"></i> PENGUMUMAN</span>
+      <div class="announce-ticker">
+        <ul class="ticker-list" id="tickerList">
+          <li>Selamat Datang ke Laman Web Rasmi KAFA SK Pelindung &bull;</li>
+          <li>Pendaftaran murid baharu sesi 2026 dibuka mulai 1 Januari 2026 &bull;</li>
+          <li>Program Khatam Al-Quran akan diadakan pada bulan Jun 2026 &bull;</li>
+          <li>Mesyuarat PIBG akan diadakan pada 15 Mei 2026 &bull;</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fas fa-user-graduate"></i></div>
+        <div class="stat-number" data-target="248">0</div>
+        <div class="stat-label">Jumlah Murid</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="stat-number" data-target="12">0</div>
+        <div class="stat-label">Tenaga Pengajar</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fas fa-book-quran"></i></div>
+        <div class="stat-number" data-target="6">0</div>
+        <div class="stat-label">Mata Pelajaran</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fas fa-award"></i></div>
+        <div class="stat-number" data-target="15">0</div>
+        <div class="stat-label">Tahun Beroperasi</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container content-grid">
+
+      <!-- Left: Main Articles -->
+      <div class="content-main">
+
+        <!-- Berita Terkini -->
+        <section class="section-block">
+          <div class="section-header">
+            <h2><i class="fas fa-newspaper"></i> Berita &amp; Pengumuman Terkini</h2>
+            <a href="pages/berita.html" class="view-all">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+          </div>
+
+          <div class="news-grid">
+            <article class="news-card news-featured">
+              <div class="news-badge">Terkini</div>
+              <div class="news-date"><i class="far fa-calendar"></i> 8 Mei 2026</div>
+              <h3><a href="pages/berita.html">Program Khatam Al-Quran Peringkat Sekolah 2026</a></h3>
+              <p>Program Khatam Al-Quran Peringkat KAFA SK Pelindung akan diadakan pada bulan Jun 2026. Seramai 45 orang murid telah berjaya mengkhatamkan Al-Quran pada tahun ini...</p>
+              <a href="pages/berita.html" class="read-more">Baca Selanjutnya <i class="fas fa-chevron-right"></i></a>
+            </article>
+
+            <article class="news-card">
+              <div class="news-date"><i class="far fa-calendar"></i> 3 Mei 2026</div>
+              <h3><a href="pages/berita.html">Kejayaan Murid KAFA dalam Pertandingan Tilawah</a></h3>
+              <p>Murid-murid KAFA SK Pelindung telah meraih kejayaan cemerlang dalam Pertandingan Tilawah Al-Quran Peringkat Daerah Rompin 2026...</p>
+              <a href="pages/berita.html" class="read-more">Baca Selanjutnya <i class="fas fa-chevron-right"></i></a>
+            </article>
+
+            <article class="news-card">
+              <div class="news-date"><i class="far fa-calendar"></i> 28 April 2026</div>
+              <h3><a href="pages/berita.html">Lawatan Sambil Belajar ke Masjid Negeri Pahang</a></h3>
+              <p>Seramai 80 orang murid dan 4 orang guru telah mengambil bahagian dalam lawatan sambil belajar ke Masjid Abu Bakar, Pekan, Pahang...</p>
+              <a href="pages/berita.html" class="read-more">Baca Selanjutnya <i class="fas fa-chevron-right"></i></a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Mata Pelajaran -->
+        <section class="section-block">
+          <div class="section-header">
+            <h2><i class="fas fa-book-open"></i> Mata Pelajaran KAFA</h2>
+            <a href="pages/kurikulum.html" class="view-all">Lihat Semua <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="subject-grid">
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#003580;">
+                <i class="fas fa-book-quran"></i>
+              </div>
+              <h4>Al-Quran</h4>
+              <p>Bacaan, Tajwid &amp; Hafazan</p>
+            </div>
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#cc0001;">
+                <i class="fas fa-hands-praying"></i>
+              </div>
+              <h4>Fardu Ain</h4>
+              <p>Rukun Islam &amp; Ibadah Harian</p>
+            </div>
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#007a3d;">
+                <i class="fas fa-moon"></i>
+              </div>
+              <h4>Akidah</h4>
+              <p>Rukun Iman &amp; Tauhid</p>
+            </div>
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#e67e22;">
+                <i class="fas fa-heart"></i>
+              </div>
+              <h4>Akhlak</h4>
+              <p>Adab &amp; Akhlak Mulia</p>
+            </div>
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#8e44ad;">
+                <i class="fas fa-pen-nib"></i>
+              </div>
+              <h4>Jawi</h4>
+              <p>Tulisan &amp; Bacaan Jawi</p>
+            </div>
+            <div class="subject-card">
+              <div class="subject-icon" style="background:#16a085;">
+                <i class="fas fa-star-and-crescent"></i>
+              </div>
+              <h4>Sirah</h4>
+              <p>Sejarah Islam &amp; Nabi</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Aktiviti Terkini -->
+        <section class="section-block">
+          <div class="section-header">
+            <h2><i class="fas fa-calendar-check"></i> Aktiviti &amp; Program</h2>
+            <a href="pages/galeri.html" class="view-all">Galeri <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="activity-list">
+            <div class="activity-item">
+              <div class="activity-date">
+                <span class="day">15</span>
+                <span class="month">Mei</span>
+              </div>
+              <div class="activity-details">
+                <h4>Mesyuarat PIBG Kali Pertama 2026</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Dewan SK Pelindung &nbsp;|&nbsp; <i class="fas fa-clock"></i> 8:00 Pagi</p>
+              </div>
+              <span class="activity-badge badge-upcoming">Akan Datang</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-date">
+                <span class="day">20</span>
+                <span class="month">Jun</span>
+              </div>
+              <div class="activity-details">
+                <h4>Majlis Khatam Al-Quran 2026</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Dewan SK Pelindung &nbsp;|&nbsp; <i class="fas fa-clock"></i> 9:00 Pagi</p>
+              </div>
+              <span class="activity-badge badge-upcoming">Akan Datang</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-date">
+                <span class="day">5</span>
+                <span class="month">Apr</span>
+              </div>
+              <div class="activity-details">
+                <h4>Pertandingan Tilawah Al-Quran Daerah Rompin</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rompin, Pahang &nbsp;|&nbsp; <i class="fas fa-clock"></i> 8:00 Pagi</p>
+              </div>
+              <span class="activity-badge badge-done">Selesai</span>
+            </div>
+            <div class="activity-item">
+              <div class="activity-date">
+                <span class="day">28</span>
+                <span class="month">Apr</span>
+              </div>
+              <div class="activity-details">
+                <h4>Lawatan Sambil Belajar – Masjid Negeri Pahang</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Pekan, Pahang &nbsp;|&nbsp; <i class="fas fa-clock"></i> 7:30 Pagi</p>
+              </div>
+              <span class="activity-badge badge-done">Selesai</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right: Sidebar -->
+      <aside class="content-sidebar">
+
+        <!-- Waktu Solat -->
+        <div class="sidebar-widget">
+          <div class="widget-header">
+            <h3><i class="fas fa-mosque"></i> Waktu Solat</h3>
+            <small>Rompin, Pahang</small>
+          </div>
+          <div class="prayer-times">
+            <div class="prayer-item">
+              <span class="prayer-name">Subuh</span>
+              <span class="prayer-time">5:48 AM</span>
+            </div>
+            <div class="prayer-item">
+              <span class="prayer-name">Syuruk</span>
+              <span class="prayer-time">7:06 AM</span>
+            </div>
+            <div class="prayer-item active-prayer">
+              <span class="prayer-name">Zohor</span>
+              <span class="prayer-time">1:12 PM</span>
+            </div>
+            <div class="prayer-item">
+              <span class="prayer-name">Asar</span>
+              <span class="prayer-time">4:25 PM</span>
+            </div>
+            <div class="prayer-item">
+              <span class="prayer-name">Maghrib</span>
+              <span class="prayer-time">7:16 PM</span>
+            </div>
+            <div class="prayer-item">
+              <span class="prayer-name">Isyak</span>
+              <span class="prayer-time">8:27 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pautan Penting -->
+        <div class="sidebar-widget">
+          <div class="widget-header">
+            <h3><i class="fas fa-link"></i> Pautan Penting</h3>
+          </div>
+          <ul class="quick-links">
+            <li><a href="https://www.moe.gov.my" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Kementerian Pendidikan Malaysia</a></li>
+            <li><a href="https://www.islam.gov.my" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Jabatan Kemajuan Islam Malaysia</a></li>
+            <li><a href="https://www.muip.gov.my" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Majlis Ugama Islam Pahang</a></li>
+            <li><a href="https://www.pahang.gov.my" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Portal Rasmi Negeri Pahang</a></li>
+            <li><a href="https://www.1bestarinet.net" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> 1BestariNet</a></li>
+          </ul>
+        </div>
+
+        <!-- Galeri Mini -->
+        <div class="sidebar-widget">
+          <div class="widget-header">
+            <h3><i class="fas fa-images"></i> Galeri Aktiviti</h3>
+            <a href="pages/galeri.html" class="widget-more">Lihat Semua</a>
+          </div>
+          <div class="mini-gallery">
+            <div class="gallery-thumb" style="background: linear-gradient(135deg, #003580, #0056b3);">
+              <i class="fas fa-book-quran"></i>
+              <span>Khatam Al-Quran</span>
+            </div>
+            <div class="gallery-thumb" style="background: linear-gradient(135deg, #cc0001, #ff4444);">
+              <i class="fas fa-trophy"></i>
+              <span>Pertandingan</span>
+            </div>
+            <div class="gallery-thumb" style="background: linear-gradient(135deg, #007a3d, #00b359);">
+              <i class="fas fa-mosque"></i>
+              <span>Lawatan</span>
+            </div>
+            <div class="gallery-thumb" style="background: linear-gradient(135deg, #e67e22, #f39c12);">
+              <i class="fas fa-users"></i>
+              <span>Program</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hubungi Kami -->
+        <div class="sidebar-widget widget-contact">
+          <div class="widget-header">
+            <h3><i class="fas fa-phone-alt"></i> Hubungi Kami</h3>
+          </div>
+          <ul class="contact-list">
+            <li><i class="fas fa-map-marker-alt"></i> Jalan Pelindung, 26800 Pelindung, Pahang</li>
+            <li><i class="fas fa-phone"></i> +609-876 5432</li>
+            <li><i class="fas fa-fax"></i> +609-876 5433</li>
+            <li><i class="fas fa-envelope"></i> kafa.skpelindung@moe.gov.my</li>
+          </ul>
+          <a href="pages/hubungi.html" class="btn btn-primary btn-block">Hantar Pertanyaan</a>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <div class="footer-crescent">☪</div>
+            <div>
+              <strong>KAFA SK Pelindung</strong>
+              <small>Kelas Al-Quran dan Fardu Ain</small>
+            </div>
+          </div>
+          <p class="footer-desc">Melahirkan generasi Muslim yang berilmu, berakhlak mulia dan beriman kepada Allah SWT.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Pautan Pantas</h4>
+          <ul>
+            <li><a href="index.html">Laman Utama</a></li>
+            <li><a href="pages/profil.html">Profil Sekolah</a></li>
+            <li><a href="pages/kurikulum.html">Kurikulum</a></li>
+            <li><a href="pages/berita.html">Berita &amp; Aktiviti</a></li>
+            <li><a href="pages/galeri.html">Galeri</a></li>
+            <li><a href="pages/hubungi.html">Hubungi Kami</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Maklumat Sekolah</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> Jalan Pelindung, 26800 Pelindung, Pahang Darul Makmur</li>
+            <li><i class="fas fa-phone"></i> +609-876 5432</li>
+            <li><i class="fas fa-envelope"></i> kafa.skpelindung@moe.gov.my</li>
+            <li><i class="fas fa-clock"></i> Isnin – Khamis: 2.00 – 5.30 petang</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Agensi Berkaitan</h4>
+          <ul>
+            <li><a href="https://www.moe.gov.my" target="_blank" rel="noopener">Kementerian Pendidikan Malaysia</a></li>
+            <li><a href="https://www.islam.gov.my" target="_blank" rel="noopener">JAKIM</a></li>
+            <li><a href="https://www.muip.gov.my" target="_blank" rel="noopener">MUIP Pahang</a></li>
+            <li><a href="https://www.pahang.gov.my" target="_blank" rel="noopener">Portal Negeri Pahang</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 KAFA Sekolah Kebangsaan Pelindung. Hak Cipta Terpelihara.</p>
+        <p>Dibangunkan oleh Unit ICT KAFA SK Pelindung</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

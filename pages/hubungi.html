@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hubungi Kami – KAFA SK Pelindung</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fas fa-calendar-alt"></i> <span id="current-date"></span></span>
+        <span><i class="fas fa-clock"></i> <span id="current-time"></span></span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+60987654321"><i class="fas fa-phone"></i> +609-876 5432</a>
+        <a href="mailto:kafa.skpelindung@moe.gov.my"><i class="fas fa-envelope"></i> kafa.skpelindung@moe.gov.my</a>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-logo">
+        <div class="logo-icon"><div class="logo-crescent">☪</div></div>
+        <div class="header-title">
+          <h1>KAFA SK Pelindung</h1>
+          <p>Kelas Al-Quran dan Fardu Ain</p>
+          <p class="header-sub">Sekolah Kebangsaan Pelindung</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html"><i class="fas fa-home"></i> Laman Utama</a></li>
+        <li><a href="profil.html"><i class="fas fa-school"></i> Profil Sekolah</a></li>
+        <li><a href="kurikulum.html"><i class="fas fa-book-open"></i> Kurikulum</a></li>
+        <li><a href="berita.html"><i class="fas fa-newspaper"></i> Berita &amp; Aktiviti</a></li>
+        <li><a href="galeri.html"><i class="fas fa-images"></i> Galeri</a></li>
+        <li><a href="hubungi.html" class="active"><i class="fas fa-envelope"></i> Hubungi Kami</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="page-banner-overlay"></div>
+    <div class="container page-banner-content">
+      <h2><i class="fas fa-envelope"></i> Hubungi Kami</h2>
+      <nav aria-label="breadcrumb" class="breadcrumb">
+        <a href="../index.html">Laman Utama</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Hubungi Kami</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container page-layout">
+      <div class="page-main">
+
+        <!-- Contact Info Cards -->
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="cc-icon" style="background:#003580;"><i class="fas fa-map-marker-alt"></i></div>
+            <h4>Alamat</h4>
+            <p>Jalan Pelindung, 26800 Pelindung, Pahang Darul Makmur</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon" style="background:#cc0001;"><i class="fas fa-phone"></i></div>
+            <h4>Telefon</h4>
+            <p>+609-876 5432</p>
+            <p>+609-876 5433 (Faks)</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon" style="background:#007a3d;"><i class="fas fa-envelope"></i></div>
+            <h4>E-mel</h4>
+            <p>kafa.skpelindung@moe.gov.my</p>
+          </div>
+          <div class="contact-card">
+            <div class="cc-icon" style="background:#e67e22;"><i class="fas fa-clock"></i></div>
+            <h4>Waktu Operasi</h4>
+            <p>Isnin – Khamis</p>
+            <p>2.00 – 5.30 Petang</p>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <section class="section-block">
+          <div class="section-header">
+            <h2><i class="fas fa-paper-plane"></i> Hantar Pertanyaan</h2>
+          </div>
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nama">Nama Penuh <span class="required">*</span></label>
+                  <input type="text" id="nama" name="nama" placeholder="Masukkan nama penuh anda" required />
+                </div>
+                <div class="form-group">
+                  <label for="telefon">No. Telefon <span class="required">*</span></label>
+                  <input type="tel" id="telefon" name="telefon" placeholder="Contoh: 0123456789" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="emel">Alamat E-mel <span class="required">*</span></label>
+                <input type="email" id="emel" name="emel" placeholder="Masukkan alamat e-mel anda" required />
+              </div>
+              <div class="form-group">
+                <label for="subjek">Subjek <span class="required">*</span></label>
+                <select id="subjek" name="subjek" required>
+                  <option value="">-- Pilih Subjek --</option>
+                  <option>Pertanyaan Pendaftaran</option>
+                  <option>Maklumat Kurikulum</option>
+                  <option>Jadual Waktu</option>
+                  <option>Yuran &amp; Bayaran</option>
+                  <option>Aktiviti &amp; Program</option>
+                  <option>Lain-lain</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="mesej">Mesej <span class="required">*</span></label>
+                <textarea id="mesej" name="mesej" rows="6" placeholder="Taip mesej anda di sini..." required></textarea>
+              </div>
+              <div class="form-footer">
+                <p class="form-note"><span class="required">*</span> Ruangan wajib diisi</p>
+                <button type="submit" class="btn btn-primary">
+                  <i class="fas fa-paper-plane"></i> Hantar Mesej
+                </button>
+              </div>
+            </form>
+            <div class="form-success" id="formSuccess" style="display:none;">
+              <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+              <h3>Terima Kasih!</h3>
+              <p>Mesej anda telah berjaya dihantar. Kami akan menghubungi anda dalam masa 1-2 hari bekerja.</p>
+              <button class="btn btn-primary" onclick="document.getElementById('formSuccess').style.display='none'; document.getElementById('contactForm').style.display='block';">
+                Hantar Pertanyaan Lain
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Map -->
+        <section class="section-block">
+          <div class="section-header">
+            <h2><i class="fas fa-map-marked-alt"></i> Lokasi Kami</h2>
+          </div>
+          <div class="map-container">
+            <div class="map-placeholder">
+              <i class="fas fa-map-marked-alt"></i>
+              <h4>KAFA Sekolah Kebangsaan Pelindung</h4>
+              <p>Jalan Pelindung, 26800 Pelindung, Pahang Darul Makmur</p>
+              <a href="https://www.google.com/maps/search/Sekolah+Kebangsaan+Pelindung+Pahang" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:1rem;">
+                <i class="fas fa-directions"></i> Dapatkan Arah
+              </a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="page-sidebar">
+        <div class="sidebar-widget">
+          <div class="widget-header"><h3><i class="fas fa-info-circle"></i> Maklumat Pejabat</h3></div>
+          <ul class="contact-list" style="padding:0.8rem 1.1rem;">
+            <li><i class="fas fa-map-marker-alt"></i> Jalan Pelindung, 26800 Pelindung, Pahang</li>
+            <li><i class="fas fa-phone"></i> +609-876 5432</li>
+            <li><i class="fas fa-fax"></i> +609-876 5433</li>
+            <li><i class="fas fa-envelope"></i> kafa.skpelindung@moe.gov.my</li>
+            <li><i class="fas fa-clock"></i> Isnin – Khamis: 2.00 – 5.30 ptg</li>
+          </ul>
+        </div>
+        <div class="sidebar-widget">
+          <div class="widget-header"><h3><i class="fab fa-whatsapp"></i> WhatsApp</h3></div>
+          <div style="padding:1rem 1.1rem;">
+            <p style="font-size:0.85rem; margin-bottom:0.8rem;">Hubungi kami terus melalui WhatsApp untuk respon yang lebih cepat.</p>
+            <a href="https://wa.me/60987654321" target="_blank" rel="noopener" class="btn btn-primary btn-block" style="background:#25d366; border-color:#25d366;">
+              <i class="fab fa-whatsapp"></i> Hubungi via WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="sidebar-widget">
+          <div class="widget-header"><h3><i class="fas fa-share-alt"></i> Media Sosial</h3></div>
+          <div style="padding:1rem 1.1rem;">
+            <div class="social-links">
+              <a href="#" class="social-link" style="background:#1877f2;">
+                <i class="fab fa-facebook-f"></i> Facebook KAFA SK Pelindung
+              </a>
+              <a href="#" class="social-link" style="background:#0088cc;">
+                <i class="fab fa-telegram-plane"></i> Telegram Ibu Bapa
+              </a>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="border-top:none;">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 KAFA Sekolah Kebangsaan Pelindung. Hak Cipta Terpelihara.</p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+  <script src="../js/main.js"></script>
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactForm').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'flex';
+    }
+  </script>
+</body>
+</html>

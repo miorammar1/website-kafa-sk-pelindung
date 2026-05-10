@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri – KAFA SK Pelindung</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fas fa-calendar-alt"></i> <span id="current-date"></span></span>
+        <span><i class="fas fa-clock"></i> <span id="current-time"></span></span>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-logo">
+        <div class="logo-icon"><div class="logo-crescent">☪</div></div>
+        <div class="header-title">
+          <h1>KAFA SK Pelindung</h1>
+          <p>Kelas Al-Quran dan Fardu Ain</p>
+          <p class="header-sub">Sekolah Kebangsaan Pelindung</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="main-nav">
+    <div class="container nav-inner">
+      <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="../index.html"><i class="fas fa-home"></i> Laman Utama</a></li>
+        <li><a href="profil.html"><i class="fas fa-school"></i> Profil Sekolah</a></li>
+        <li><a href="kurikulum.html"><i class="fas fa-book-open"></i> Kurikulum</a></li>
+        <li><a href="berita.html"><i class="fas fa-newspaper"></i> Berita &amp; Aktiviti</a></li>
+        <li><a href="galeri.html" class="active"><i class="fas fa-images"></i> Galeri</a></li>
+        <li><a href="hubungi.html"><i class="fas fa-envelope"></i> Hubungi Kami</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <div class="page-banner-overlay"></div>
+    <div class="container page-banner-content">
+      <h2><i class="fas fa-images"></i> Galeri Aktiviti</h2>
+      <nav aria-label="breadcrumb" class="breadcrumb">
+        <a href="../index.html">Laman Utama</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Galeri</span>
+      </nav>
+    </div>
+  </div>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="gallery-filter">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="quran">Al-Quran</button>
+        <button class="filter-btn" data-filter="pertandingan">Pertandingan</button>
+        <button class="filter-btn" data-filter="lawatan">Lawatan</button>
+        <button class="filter-btn" data-filter="majlis">Majlis</button>
+      </div>
+
+      <div class="gallery-mosaic">
+        <div class="gallery-item" data-category="quran">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #003580 0%, #0056b3 100%);">
+            <i class="fas fa-book-quran"></i>
+            <span>Kelas Al-Quran Tahun 1</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Kelas Al-Quran Tahun 1</h4>
+              <p>Sesi pembelajaran Al-Quran bersama Ustazah Faridah</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="majlis">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #007a3d 0%, #00b359 100%);">
+            <i class="fas fa-star"></i>
+            <span>Majlis Khatam Al-Quran 2025</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Majlis Khatam Al-Quran 2025</h4>
+              <p>Majlis yang dihadiri oleh 38 orang khatam Al-Quran</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="pertandingan">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #cc0001 0%, #ff4444 100%);">
+            <i class="fas fa-trophy"></i>
+            <span>Pertandingan Tilawah Daerah</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Pertandingan Tilawah Daerah Rompin</h4>
+              <p>Pemenang tempat pertama kategori mumayyiz</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="lawatan">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #e67e22 0%, #f39c12 100%);">
+            <i class="fas fa-mosque"></i>
+            <span>Lawatan ke Masjid Pahang</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Lawatan ke Masjid Abu Bakar, Pekan</h4>
+              <p>Lawatan sambil belajar 80 orang murid, April 2026</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="quran">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #8e44ad 0%, #a855f7 100%);">
+            <i class="fas fa-pen-nib"></i>
+            <span>Kelas Jawi Tahun 3</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Kelas Tulisan Jawi Tahun 3</h4>
+              <p>Murid mempelajari tulisan Jawi bersama Ustaz Azman</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="majlis">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #16a085 0%, #1abc9c 100%);">
+            <i class="fas fa-users"></i>
+            <span>Iftar Jemaah Ramadan 1447H</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Iftar Jemaah Ramadan 1447H</h4>
+              <p>Program iftar bersama murid-murid dan guru KAFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="pertandingan">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);">
+            <i class="fas fa-medal"></i>
+            <span>Pertandingan Hafazan Peringkat Negeri</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Pertandingan Hafazan Peringkat Negeri Pahang</h4>
+              <p>Wakil KAFA SK Pelindung ke peringkat negeri</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="lawatan">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1a5276 0%, #2e86c1 100%);">
+            <i class="fas fa-bus"></i>
+            <span>Lawatan Sambil Belajar 2025</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Lawatan Sambil Belajar 2025</h4>
+              <p>Murid-murid bersiap untuk lawatan tahunan</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="majlis">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #922b21 0%, #e74c3c 100%);">
+            <i class="fas fa-hand-holding-heart"></i>
+            <span>Hari Graduasi KAFA 2025</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Majlis Graduasi KAFA 2025</h4>
+              <p>Majlis penamat bagi murid-murid tahun 6 KAFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="quran">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #1e8449 0%, #27ae60 100%);">
+            <i class="fas fa-microphone"></i>
+            <span>Latihan Tilawah Al-Quran</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Sesi Latihan Tilawah Al-Quran</h4>
+              <p>Latihan persediaan untuk pertandingan peringkat daerah</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="pertandingan">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #784212 0%, #d35400 100%);">
+            <i class="fas fa-certificate"></i>
+            <span>Penyampaian Hadiah 2025</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Majlis Penyampaian Hadiah 2025</h4>
+              <p>Penghargaan kepada murid-murid cemerlang KAFA</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="majlis">
+          <div class="gallery-placeholder" style="background: linear-gradient(135deg, #0b5345 0%, #148f77 100%);">
+            <i class="fas fa-chalkboard-teacher"></i>
+            <span>Hari Guru KAFA 2025</span>
+          </div>
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <h4>Sambutan Hari Guru KAFA 2025</h4>
+              <p>Penghargaan kepada semua guru-guru KAFA yang berdedikasi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom" style="border-top:none;">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 KAFA Sekolah Kebangsaan Pelindung. Hak Cipta Terpelihara.</p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+  <script src="../js/main.js"></script>
+  <script src="../js/galeri.js"></script>
+</body>
+</html>
